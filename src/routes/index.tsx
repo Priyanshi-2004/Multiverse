@@ -37,10 +37,10 @@ function Index() {
       <Navbar />
       <Hero />
       <VersesGrid />
-      <ProjectsSection />
+      {/* <ProjectsSection /> */}
       <DashboardPreview />
       <UniverseMap />
-      <Stats />
+      {/* <Stats /> */}
       <AIFeatures />
       <TeamShowcase />
       <TechMarquee />

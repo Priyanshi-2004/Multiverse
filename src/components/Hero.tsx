@@ -58,7 +58,7 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.1 }}
           className="text-cosmic text-6xl font-bold leading-[1.05] tracking-tight md:text-8xl"
         >
-          🌌 MULTIVERSE
+          MULTIVERSE
         </motion.h1>
 
         <motion.p
@@ -99,10 +99,15 @@ export function Hero() {
         {/* Floating preview chips */}
         <div className="mt-20 grid grid-cols-2 gap-4 md:grid-cols-4">
           {[
-            { k: "12", l: "Verses" },
-            { k: "36", l: "Projects" },
-            { k: "108", l: "AI Models" },
-            { k: "∞", l: "Possibilities" },
+            { k: "TravelVerse", l: "Travel Analytics" },
+            { k: "EcoVerse", l: "Environmental Insights" },
+            { k: "CyberVerse", l: "Cybersecurity Analysis" },
+            { k: "HealthVerse", l: "Healthcare Predictions" },
+            { k: "SocialVerse", l: "Social Media Trends" },
+            { k: "BusinessVerse", l: "Market Intelligence" },
+            { k: "AIVerse", l: "AI Prototypes" },
+            { k: "FinanceVerse", l: "Financial Forecasting" },
+
           ].map((s, i) => (
             <motion.div
               key={s.l}

@@ -3,7 +3,6 @@ import { Orbit } from "lucide-react";
 
 const links = [
   { href: "#verses", label: "Verses" },
-  { href: "#projects", label: "Projects" },
   { href: "#dashboard", label: "Dashboard" },
   { href: "#universe", label: "Universe" },
   { href: "#team", label: "Team" },

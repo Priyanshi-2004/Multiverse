@@ -1,3 +1,17 @@
+node_modules/
+dist/
+.vite/
+.cache/
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+build/
+public/build/
+.next/
+coverage/
+/.dist/
 # Logs
 logs
 *.log
